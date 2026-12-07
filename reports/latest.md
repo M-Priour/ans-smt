@@ -1,6 +1,6 @@
 # Rapport $expand — ValueSets SMT ANS
 
-**Date :** 2026-11-30 18:17 UTC  
+**Date :** 2026-12-07 18:22 UTC  
 **Source :** https://smt.esante.gouv.fr/fhir  
 **Périmètre :** ValueSets `status=active`
 
@@ -31,7 +31,7 @@
 | `terminologie-cip_ucd` | 1 |
 | `terminologie-sms?vs|20241114120000` | 1 |
 | `TRE-R265-PrestationPilotageSerafin` | 1 |
-| `[a649306c-bc4c-4d1a-a164-c9160fb92d78]: A usable code system with URL urn:iso:std:iso:3166 could not be resolved.` | 1 |
+| `[8215ea69-62e5-4129-b122-76a7c29d5bc7]: A usable code system with URL urn:iso:std:iso:3166 could not be resolved.` | 1 |
 | `allergy-intolerance-criticality` | 1 |
 | `codesystem-allergy-intolerance-category.html` | 1 |
 | `allergyintolerance-clinical` | 1 |
@@ -268,7 +268,7 @@
 
 ### `LOINC is not indexed` (48)
 
-> [22b1ad52-80eb-4c63-b458-7c92facf5da8]: LOINC is not indexed!
+> [8a39157e-324a-4541-a55b-349be9cf3090]: LOINC is not indexed!
 
 - [JDV-J07-XdsTypeCode-CISIS](https://smt.esante.gouv.fr/fhir/ValueSet/JDV-J07-XdsTypeCode-CISIS) — JDV-J07-XdsTypeCode-CISIS
 - [JDV-J154-TypeGlucose-ENS](https://smt.esante.gouv.fr/fhir/ValueSet/JDV-J154-TypeGlucose-ENS) — JDV-J154-TypeGlucose-ENS
@@ -321,7 +321,7 @@
 
 ### `http://hl7.org/fhir/sid/icd-10` (37)
 
-> [098c1b29-31d5-4fd9-87ff-7a9273cf82e9]: A usable code system with URL http://hl7.org/fhir/sid/icd-10 could not be resolved.
+> [62b75e86-c1f3-4116-995f-796506fd59cc]: A usable code system with URL http://hl7.org/fhir/sid/icd-10 could not be resolved.
 
 - [jdv-anomalie-croissance-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-anomalie-croissance-cisis) — JDV Anomalie Croissance CISIS
 - [jdv-antecedant-medical-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-antecedant-medical-cisis) — JDV Antecedant Medical CISIS
@@ -363,7 +363,7 @@
 
 ### `http://hl7.org/fhir/uv/ips/CodeSystem/absent-unknown-uv-ips` (6)
 
-> [573da186-4eee-4b32-879f-ab861c6a79c1]: A usable code system with URL http://hl7.org/fhir/uv/ips/CodeSystem/absent-unknown-uv-ips could not be resolved.
+> [1cf0daf1-9135-4128-a423-4867ecfbc3f9]: A usable code system with URL http://hl7.org/fhir/uv/ips/CodeSystem/absent-unknown-uv-ips could not be resolved.
 
 - [jdv-absent-or-unknown-allergy-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-absent-or-unknown-allergy-cisis) — JDV Absent Or Unknown Allergy CISIS
 - [jdv-absent-or-unknown-devices-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-absent-or-unknown-devices-cisis) — JDV Absent Or Unknown Devices CISIS
@@ -374,7 +374,7 @@
 
 ### `http://www.whocc.no/atc` (6)
 
-> [fe0470d9-edea-48ec-9ddc-079e5a1bed1b]: A usable code system with URL http://www.whocc.no/atc could not be resolved.
+> [89a56796-996a-434a-a70a-c84f4df8881d]: A usable code system with URL http://www.whocc.no/atc could not be resolved.
 
 - [jdv-allergie-vaccin-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-allergie-vaccin-cisis) — JDV Allergie Vaccin CISIS
 - [jdv-classe-therapie-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-classe-therapie-cisis) — JDV Classe Therapie CISIS
@@ -385,7 +385,7 @@
 
 ### `http://unitsofmeasure.org` (4)
 
-> [4f7fe6d6-c516-4723-855d-e0d66073d7ed]: A usable code system with URL http://unitsofmeasure.org could not be resolved.
+> [c7dc1025-005a-47d2-acce-c850336d5e36]: A usable code system with URL http://unitsofmeasure.org could not be resolved.
 
 - [JDV-J163-GlucoseUnits-ENS](https://smt.esante.gouv.fr/fhir/ValueSet/JDV-J163-GlucoseUnits-ENS) — JDV-J163-GlucoseUnits-ENS
 - [JDV-J278-UcumUniteMesure-UPNOS](https://smt.esante.gouv.fr/fhir/ValueSet/JDV-J278-UcumUniteMesure-UPNOS) — JDV-J278-UcumUniteMesure-UPNOS
@@ -394,7 +394,7 @@
 
 ### `https://smt.esante.gouv.fr/terminologie-adicap` (4)
 
-> [14be74bf-6749-470d-9a4a-c17d18950c05]: A usable code system with URL https://smt.esante.gouv.fr/terminologie-adicap could not be resolved.
+> [ebaef063-5772-42ff-95d2-86e0cf20a8b5]: A usable code system with URL https://smt.esante.gouv.fr/terminologie-adicap could not be resolved.
 
 - [jdv-conditionnement-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-conditionnement-cisis) — JDV Conditionnement CISIS
 - [jdv-organe-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-organe-cisis) — JDV Organe CISIS
@@ -403,7 +403,7 @@
 
 ### `http://dicom.nema.org/resources/ontology/DCM` (4)
 
-> [849a77c7-ce4b-410a-8d24-1274b6e2013c]: A usable code system with URL http://dicom.nema.org/resources/ontology/DCM could not be resolved.
+> [eacbd55e-a9ba-4ec5-b33a-0391ab0b0889]: A usable code system with URL http://dicom.nema.org/resources/ontology/DCM could not be resolved.
 
 - [jdv-imagerie-objectif-reference-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-imagerie-objectif-reference-cisis) — JDV Imagerie Objectif Reference CISIS
 - [jdv-modalite-acquisition-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-modalite-acquisition-cisis) — JDV Modalite Acquisition CISIS
@@ -412,7 +412,7 @@
 
 ### `https://smt.esante.gouv.fr/terminologie-ncit` (3)
 
-> [14f8187e-e0c2-4e97-9b6e-644058adba0c]: A usable code system with URL https://smt.esante.gouv.fr/terminologie-ncit could not be resolved.
+> [7358770e-f7fa-43bf-b6de-8c76a1f44c1c]: A usable code system with URL https://smt.esante.gouv.fr/terminologie-ncit could not be resolved.
 
 - [JDV-J146-MethodBodyHeight-ENS](https://smt.esante.gouv.fr/fhir/ValueSet/JDV-J146-MethodBodyHeight-ENS) — JDV-J146-MethodBodyHeight-ENS
 - [JDV-J159-MethodPainSeverity-ENS](https://smt.esante.gouv.fr/fhir/ValueSet/JDV-J159-MethodPainSeverity-ENS) — JDV-J159-MethodPainSeverity-ENS
@@ -420,7 +420,7 @@
 
 ### `http://hl7.org/fhir/sid/icf` (3)
 
-> [3e343af4-6924-456f-9dff-e8de19040c0a]: A usable code system with URL http://hl7.org/fhir/sid/icf could not be resolved.
+> [03501cbe-7f68-4aa5-9cc9-760749906c75]: A usable code system with URL http://hl7.org/fhir/sid/icf could not be resolved.
 
 - [jdv-evaluation-aggir-pa-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-evaluation-aggir-pa-cisis) — JDV Evaluation Aggir Pa CISIS
 - [jdv-evaluation-aggir-ph-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-evaluation-aggir-ph-cisis) — JDV Evaluation Aggir Ph CISIS
@@ -428,111 +428,111 @@
 
 ### `http://dicom.nema.org/resources/ontology/DCMUID` (2)
 
-> [4d8ac055-3793-48a3-bf99-990e45f168d9]: A usable code system with URL http://dicom.nema.org/resources/ontology/DCMUID could not be resolved.
+> [c1c3afd6-099d-45ba-a045-66711049f185]: A usable code system with URL http://dicom.nema.org/resources/ontology/DCMUID could not be resolved.
 
 - [JDV-J10-XdsFormatCode-CISIS](https://smt.esante.gouv.fr/fhir/ValueSet/JDV-J10-XdsFormatCode-CISIS) — JDV-J10-XdsFormatCode-CISIS
 - [JDV-J60-FormatCode-DMP](https://smt.esante.gouv.fr/fhir/ValueSet/JDV-J60-FormatCode-DMP) — JDV-J60-FormatCode-DMP
 
 ### `http://terminology.hl7.org/CodeSystem/v3-RoleClass` (2)
 
-> [2b592a73-cab3-423e-9b29-a6945c86116c]: A usable code system with URL http://terminology.hl7.org/CodeSystem/v3-RoleClass could not be resolved.
+> [5c2d821a-8924-4e71-95b9-bc378bb3279c]: A usable code system with URL http://terminology.hl7.org/CodeSystem/v3-RoleClass could not be resolved.
 
 - [jdv-hl7-v3-RoleClassIngredientEntity-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-hl7-v3-RoleClassIngredientEntity-cisis) — RoleClassIngredientEntity
 - [jdv-role-informateur-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-role-informateur-cisis) — Jdv Role Informateur CISIS
 
 ### `https://smt.esante.gouv.fr/terminologie-cip_ucd` (1)
 
-> A definition for CodeSystem 'https://smt.esante.gouv.fr/terminologie-cip_ucd' version '2026-11' could not be found, so the value set cannot be expanded. Valid versions: 2026-11
+> A definition for CodeSystem 'https://smt.esante.gouv.fr/terminologie-cip_ucd' version '2026-12' could not be found, so the value set cannot be expanded. Valid versions: 2026-12
 
 - [vs-cipucd-all](https://smt.esante.gouv.fr/fhir/ValueSet/vs-cipucd-all) — vs-cipucd-all
 
 ### `https://smt.esante.gouv.fr/terminologie-sms?vs|20241114120000` (1)
 
-> [9b624c13-dff6-4059-8139-748e43eb3ba0]: The expansion of value set https://smt.esante.gouv.fr/terminologie-sms?vs|20241114120000 was too big (>50000).
+> [416f26ff-e4d0-4ae1-acb8-458246518e96]: The expansion of value set https://smt.esante.gouv.fr/terminologie-sms?vs|20241114120000 was too big (>50000).
 
 - [vs-sms-all](https://smt.esante.gouv.fr/fhir/ValueSet/vs-sms-all) — vs-sms-all
 
 ### `https://mos.esante.gouv.fr/NOS/TRE_R265-PrestationPilotageSerafin/FHIR/TRE-R265-PrestationPilotageSerafin` (1)
 
-> [5605285c-8565-457e-9527-dec699ab2fa9]: A usable code system with URL https://mos.esante.gouv.fr/NOS/TRE_R265-PrestationPilotageSerafin/FHIR/TRE-R265-PrestationPilotageSerafin could not be resolved.
+> [bd913149-b953-40d4-a77e-293b18a61077]: A usable code system with URL https://mos.esante.gouv.fr/NOS/TRE_R265-PrestationPilotageSerafin/FHIR/TRE-R265-PrestationPilotageSerafin could not be resolved.
 
 - [JDV-J51-FamilleActiviteOperationnelle-ROR](https://smt.esante.gouv.fr/fhir/ValueSet/JDV-J51-FamilleActiviteOperationnelle-ROR) — JDV-J51-FamilleActiviteOperationnelle-ROR
 
-### `[a649306c-bc4c-4d1a-a164-c9160fb92d78]: A usable code system with URL urn:iso:std:iso:3166 could not be resolved.` (1)
+### `[8215ea69-62e5-4129-b122-76a7c29d5bc7]: A usable code system with URL urn:iso:std:iso:3166 could not be resolved.` (1)
 
-> [a649306c-bc4c-4d1a-a164-c9160fb92d78]: A usable code system with URL urn:iso:std:iso:3166 could not be resolved.
+> [8215ea69-62e5-4129-b122-76a7c29d5bc7]: A usable code system with URL urn:iso:std:iso:3166 could not be resolved.
 
 - [jdv-hl7-iso3166-1-2-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-hl7-iso3166-1-2-cisis) — Iso 3166 Part 1: 2 Letter Codes
 
 ### `http://hl7.org/fhir/allergy-intolerance-criticality` (1)
 
-> [cb02f163-b2d9-4941-9589-8a447aab17ff]: A usable code system with URL http://hl7.org/fhir/allergy-intolerance-criticality could not be resolved.
+> [9d4f5898-3a3c-4a05-886c-50aea4e11d4d]: A usable code system with URL http://hl7.org/fhir/allergy-intolerance-criticality could not be resolved.
 
 - [jdv-hl7-allergy-intolerance-criticality-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-hl7-allergy-intolerance-criticality-cisis) — Allergy Intolerance Criticality
 
 ### `http://hl7.org/fhir/codesystem-allergy-intolerance-category.html` (1)
 
-> [4b384089-13cb-4632-9f0b-e78d32ca6214]: A usable code system with URL http://hl7.org/fhir/codesystem-allergy-intolerance-category.html could not be resolved.
+> [5354ae69-f2bb-4c6b-805f-cec75296a732]: A usable code system with URL http://hl7.org/fhir/codesystem-allergy-intolerance-category.html could not be resolved.
 
 - [jdv-hl7-allergy-intolerance-category-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-hl7-allergy-intolerance-category-cisis) — AllergyIntoleranceCategory
 
 ### `http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical` (1)
 
-> [7037566d-863d-4dff-a3d2-205fb6b1b6d3]: A usable code system with URL http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical could not be resolved.
+> [57110785-34d4-4c8e-83ce-1efd8867fdae]: A usable code system with URL http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical could not be resolved.
 
 - [jdv-hl7-allergyintolerance-clinical-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-hl7-allergyintolerance-clinical-cisis) — AllergyIntolerance Clinical Status Codes
 
 ### `http://hl7.org/fhir/days-of-week` (1)
 
-> [b38f27a7-7e3a-4b37-8e0a-e58405017141]: A usable code system with URL http://hl7.org/fhir/days-of-week could not be resolved.
+> [8cd65de4-c864-420c-b203-2d4efb599e84]: A usable code system with URL http://hl7.org/fhir/days-of-week could not be resolved.
 
 - [jdv-hl7-days-of-week-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-hl7-days-of-week-cisis) — Days Of Week
 
 ### `http://www.genenames.org/geneId` (1)
 
-> [256544e0-3296-4ca5-b921-eff22fe66d77]: A usable code system with URL http://www.genenames.org/geneId could not be resolved.
+> [ddb07c90-4252-4449-b901-acbb4d02ec91]: A usable code system with URL http://www.genenames.org/geneId could not be resolved.
 
 - [jdv-gene-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-gene-cisis) — JDV Gene CISIS
 
 ### `https://www.imdrf.org` (1)
 
-> [1270dbc1-2492-4933-98a7-81107ef1470a]: A usable code system with URL https://www.imdrf.org could not be resolved.
+> [016a79dd-d26c-4769-8b2d-ffa8af20ff10]: A usable code system with URL https://www.imdrf.org could not be resolved.
 
 - [jdv-defaillance-materielle-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-defaillance-materielle-cisis) — JDV Defaillance Materielle CISIS
 
 ### `http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl` (1)
 
-> [f65581eb-9cfc-405f-a75a-48dd45a1431e]: A usable code system with URL http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl could not be resolved.
+> [475222d7-2c87-47d1-94a1-f0cfb8e6f7e7]: A usable code system with URL http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl could not be resolved.
 
 - [jdv-methode-de-mesure-acuite-visuelle-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-methode-de-mesure-acuite-visuelle-cisis) — JDV Methode De Mesure Acuite Visuelle CISIS
 
 ### `https://smt.esante.gouv.fr/terminologie-PCS/` (1)
 
-> [3d1390a0-3e57-48ed-acd8-fe3dfb5ad7fc]: A usable code system with URL https://smt.esante.gouv.fr/terminologie-PCS/ could not be resolved.
+> [1888915f-68de-4a9d-bf2c-f41114a651eb]: A usable code system with URL https://smt.esante.gouv.fr/terminologie-PCS/ could not be resolved.
 
 - [jdv-profession-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-profession-cisis) — JDV Profession CISIS
 
 ### `https://dicom.nema.org/medical/dicom/current/output/chtml/part06/chapter_a.html` (1)
 
-> [37d51dd3-b621-412e-ae0b-37a31d3ed4a3]: A usable code system with URL https://dicom.nema.org/medical/dicom/current/output/chtml/part06/chapter_a.html could not be resolved.
+> [7bf0ae2f-8b34-496e-ab72-19dc4b18efac]: A usable code system with URL https://dicom.nema.org/medical/dicom/current/output/chtml/part06/chapter_a.html could not be resolved.
 
 - [jdv-sop-class-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-sop-class-cisis) — JDV Sop Class CISIS
 
 ### `https://wiki.ihe.net/index.php/IHERoleCode_Vocabulary` (1)
 
-> [55e43612-be04-4348-94a6-f477c1578dd4]: A usable code system with URL https://wiki.ihe.net/index.php/IHERoleCode_Vocabulary could not be resolved.
+> [b5fa1903-8cc1-4b7c-8fc6-b39e26f12522]: A usable code system with URL https://wiki.ihe.net/index.php/IHERoleCode_Vocabulary could not be resolved.
 
 - [jdv-secteur-activite-employeur-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-secteur-activite-employeur-cisis) — JDV Secteur Activite Employeur CISIS
 
 ### `https://smt.esante.gouv.fr/terminologie-tccr` (1)
 
-> [84b365ed-9052-4dfd-90e5-2b9545ef5bf3]: A usable code system with URL https://smt.esante.gouv.fr/terminologie-tccr could not be resolved.
+> [6dee29df-0279-4a9f-a5d5-a3c16ee95fb9]: A usable code system with URL https://smt.esante.gouv.fr/terminologie-tccr could not be resolved.
 
 - [jdv-technique-biologie-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-technique-biologie-cisis) — JDV Technique Biologie CISIS
 
 ### `https://smt.esante.gouv.fr/fhir/CodeSystem/1.2.250.1.213.1.1.4.322` (1)
 
-> [dfd6122d-9068-46b5-880c-44f0ba4fba29]: A usable code system with URL https://smt.esante.gouv.fr/fhir/CodeSystem/1.2.250.1.213.1.1.4.322 could not be resolved.
+> [9811d8a0-8ea4-4081-ae04-710a57c679fe]: A usable code system with URL https://smt.esante.gouv.fr/fhir/CodeSystem/1.2.250.1.213.1.1.4.322 could not be resolved.
 
 - [VS-test](https://smt.esante.gouv.fr/fhir/ValueSet/VS-test) — VS-test
 
@@ -1009,9 +1009,9 @@
 | [jdv-ufcv-voie-abord-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-ufcv-voie-abord-cisis) | JDV UFCV Voie Abord CISIS | 3 |
 | [jdv-usage-drogue-cisis](https://smt.esante.gouv.fr/fhir/ValueSet/jdv-usage-drogue-cisis) | JDV Usage Drogue CISIS | 2 |
 | [vs-atc-all](https://smt.esante.gouv.fr/fhir/ValueSet/vs-atc-all) | vs-atc-all | 7055 |
-| [vs-bdpm-all](https://smt.esante.gouv.fr/fhir/ValueSet/vs-bdpm-all) | vs-bdpm-all | 41257 |
+| [vs-bdpm-all](https://smt.esante.gouv.fr/fhir/ValueSet/vs-bdpm-all) | vs-bdpm-all | 41350 |
 | [vs-edqm-all](https://smt.esante.gouv.fr/fhir/ValueSet/vs-edqm-all) | vs-edqm-all | 1305 |
-| [vs-nuva-all](https://smt.esante.gouv.fr/fhir/ValueSet/vs-nuva-all) | vs-nuva-all | 2000 |
+| [vs-nuva-all](https://smt.esante.gouv.fr/fhir/ValueSet/vs-nuva-all) | vs-nuva-all | 2006 |
 | [vs-tre-r272-equipement-materiel-lourd-all](https://smt.esante.gouv.fr/fhir/ValueSet/vs-tre-r272-equipement-materiel-lourd-all) | Vs Tre R272 Equipement Materiel Lourd All | 8 |
 | [vs-tre-r274-activite-sanitaire-regulee-all](https://smt.esante.gouv.fr/fhir/ValueSet/vs-tre-r274-activite-sanitaire-regulee-all) | Vs Tre R274 Activite Sanitaire Regulee All | 78 |
 | [vs-tre-r361-fonction-publique-all](https://smt.esante.gouv.fr/fhir/ValueSet/vs-tre-r361-fonction-publique-all) | Vs Tre R361 Fonction Publique All | 3 |
